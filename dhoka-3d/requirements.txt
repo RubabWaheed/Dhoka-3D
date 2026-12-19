@@ -1,0 +1,26 @@
+# ---------------------------------------------------------------
+#  Dhoka 3D - Python dependencies      (details: requirements.md)
+#  Install everything:   pip install -r requirements.txt
+# ---------------------------------------------------------------
+
+# --- CORE (required) ---------------------------------------------
+pygame>=2.0
+PyOpenGL>=3.1
+numpy>=1.20
+
+# --- URDU (strongly recommended) ---------------------------------
+arabic-reshaper>=3.0
+python-bidi>=0.4
+
+# --- VOICE: the game TALKS (recommended; internet needed once) ----
+edge-tts>=6.1
+
+# --- VOICE: the game LISTENS (voice control) ----------------------
+SpeechRecognition>=3.10
+sounddevice>=0.4
+
+# --- OPTIONAL fallbacks (uncomment if you want them) --------------
+# gTTS>=2.3          # backup online text-to-speech
+# pyttsx3>=2.90      # offline English text-to-speech
+# PyAudio>=0.2.13    # alternative to sounddevice (hard to build on Windows)
+# Pillow>=10         # only needed to re-create README GIFs
